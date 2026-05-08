@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UrbanNest KL — Find Homes in Kuala Lumpur</title>
+  <meta name="description" content="UrbanNest KL helps you find apartments, condos, and homes across Kuala Lumpur—browse listings, view interiors, and connect with agents.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ——— NAV ——— -->
+  <header class="nav">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        UrbanNest KL
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="#" class="active" aria-current="page">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Properties</a>
+        <a href="#">Agents</a>
+      </nav>
+      <a class="cta" href="#">Find A House</a>
+    </div>
+  </header>
+
+  <!-- ——— HERO (background image) ——— -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>Find A House That Suits You</h1>
+        <p>Want to find a home? We are ready to help you find one that suits your lifestyle and needs.</p>
+        <a class="btn-primary" href="#popular">Get Started</a>
+
+        <ul class="stats" role="list">
+          <li class="stat"><b>1200+</b><span>Listed Properties</span></li>
+          <li class="stat"><b>4500+</b><span>Happy Customers</span></li>
+          <li class="stat"><b>100+</b><span>Awards</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ——— SEARCH ——— -->
+  <div class="search-card">
+    <form class="card" action="#" method="get">
+      <div class="card-title">Search for available properties</div>
+
+      <!-- Location -->
+      <label class="field" aria-label="Location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+          <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+          <circle cx="12" cy="11" r="2.5"/>
+        </svg>
+        <select name="location" required>
+          <option value="" selected disabled>Location (Kuala Lumpur)</option>
+          <option>KLCC</option>
+          <option>Bukit Bintang</option>
+          <option>Mont Kiara</option>
+          <option>Bangsar</option>
+          <option>Cheras</option>
+          <option>Setapak</option>
+          <option>Desa ParkCity</option>
+          <option>Hartamas</option>
+        </select>
+      </label>
+
+      <!-- Property Type -->
+      <label class="field" aria-label="Property Type">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+          <path d="M3 11l9-7 9 7"/>
+          <path d="M9 22V12h6v10"/>
+        </svg>
+        <select name="type" required>
+          <option value="" selected disabled>Property Type</option>
+          <option>Apartment</option>
+          <option>Condominium</option>
+          <option>Landed House</option>
+          <option>Studio</option>
+          <option>Office</option>
+        </select>
+      </label>
+
+      <!-- Budget -->
+      <label class="field" aria-label="Budget">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+          <rect x="2" y="6" width="20" height="12" rx="2"/>
+          <path d="M18 12h2"/>
+        </svg>
+        <input name="budget" type="text" inputmode="decimal" placeholder="Budget (e.g., RM500k – RM1.2M)" />
+      </label>
+
+      <button class="search-btn" type="submit">Search Now</button>
+    </form>
+  </div>
+
+  <!-- ===== POPULAR HOMES ===== -->
+  <section class="popular" id="popular">
+    <div class="wrap">
+      <div class="popular-head">
+        <div class="eyebrow"><span class="rule"></span> Popular</div>
+        <a class="popular-explore" href="#">Explore All <span aria-hidden="true">→</span></a>
+        <h2>Our Popular Homes</h2>
+      </div>
+
+      <div class="popular-grid">
+        <!-- NOTE: Add width/height to images when you know the real dimensions to reduce CLS -->
+        <!-- Card 1 -->
+        <article class="property-card">
+          <img class="card-img" src="assets/home-1.png" alt="Modern gabled terrace houses in Desa ParkCity, Kuala Lumpur">
+          <div class="card-body">
+            <div class="location-line">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.5"/>
+              </svg>
+              <span>Desa ParkCity, Kuala Lumpur</span>
+            </div>
+            <ul class="features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M3 12h18M4 12V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3M4 12v7h16v-7"/>
+                </svg>
+                4 Bed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="16" height="16"/><path d="M4 9h5M15 20v-5"/>
+                </svg>
+                10×10 m
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M3 12a9 9 0 1 0 18 0A9 9 0 0 0 3 12Z"/>
+                </svg>
+                1600 m²
+              </li>
+            </ul>
+            <div class="card-cta">
+              <button class="btn-book">Book Now</button>
+              <div class="price">RM 1,000,000</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="property-card">
+          <img class="card-img" src="assets/home-2.png" alt="Minimalist white modular condominium in Mont Kiara, Kuala Lumpur">
+          <div class="card-body">
+            <div class="location-line">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.5"/>
+              </svg>
+              <span>Mont Kiara, Kuala Lumpur</span>
+            </div>
+            <ul class="features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M3 12h18M4 12V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3M4 12v7h16v-7"/>
+                </svg>
+                5 Bed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="16" height="16"/><path d="M4 9h5M15 20v-5"/>
+                </svg>
+                10×10 m
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M3 12a9 9 0 1 0 18 0A9 9 0 0 0 3 12Z"/>
+                </svg>
+                1600 m²
+              </li>
+            </ul>
+            <div class="card-cta">
+              <button class="btn-book">Book Now</button>
+              <div class="price">RM 2,000,000</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="property-card">
+          <img class="card-img" src="assets/home-3.png" alt="Modern apartment block with bold color accent in Cheras, Kuala Lumpur">
+          <div class="card-body">
+            <div class="location-line">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                <circle cx="12" cy="11" r="2.5"/>
+              </svg>
+              <span>Cheras, Kuala Lumpur</span>
+            </div>
+            <ul class="features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M3 12h18M4 12V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3M4 12v7h16v-7"/>
+                </svg>
+                3 Bed
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="16" height="16"/><path d="M4 9h5M15 20v-5"/>
+                </svg>
+                10×10 m
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M3 12a9 9 0 1 0 18 0A9 9 0 0 0 3 12Z"/>
+                </svg>
+                1600 m²
+              </li>
+            </ul>
+            <div class="card-cta">
+              <button class="btn-book">Book Now</button>
+              <div class="price">RM 5,000,000</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lead row (title + short copy) -->
+  <div class="wrap fi-lead">
+    <h2 class="fi-title">
+      Discover Your Perfect <span>Property Match</span>
+    </h2>
+    <p class="fi-intro">
+      We hand-select homes and interiors that fit your lifestyle and budget.
+      Explore a curated look at this Desa ParkCity unit—materials, layout and
+      finishes are shown exactly as you can expect.
+    </p>
+  </div>
+
+  <!-- ===== FEATURED INTERIOR (DESA PARKCITY) ===== -->
+  <section class="featured-interior" id="interior">
+    <div class="wrap fi-wrap">
+
+      <!-- Left: exterior (reuse home-1) + short description -->
+      <div class="fi-left">
+        <div class="fi-card">
+          <img class="fi-main" src="assets/home-1.png" alt="Desa ParkCity modern terrace exterior">
+          <div class="fi-body">
+            <h3>Desa ParkCity — 4 Bed Modern Terrace</h3>
+            <p>
+              Approx. <b>1,600 sq ft</b> built-up (149 m²). Scandinavian–modern finishes with light oak floors,
+              slim black window frames and clean lines. Practical layout: open-plan hall, L-shaped kitchen with island,
+              master suite upstairs, and compact master bath with frameless shower.
+            </p>
+            <ul class="fi-specs">
+              <li>4 Bed</li>
+              <li>2 Bath</li>
+              <li>10 × 10 m lot</li>
+              <li>1 covered bay</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: 2×2 interiors (no labels) -->
+      <div class="fi-right">
+        <div class="fi-grid">
+          <figure class="fi-thumb">
+            <img src="assets/dp-hall.png" alt="Living hall — Desa ParkCity">
+          </figure>
+          <figure class="fi-thumb">
+            <img src="assets/dp-master.png" alt="Master bedroom — Desa ParkCity">
+          </figure>
+          <figure class="fi-thumb">
+            <img src="assets/dp-bath.png" alt="Master bathroom — Desa ParkCity">
+          </figure>
+          <figure class="fi-thumb">
+            <img src="assets/dp-kitchen.png" alt="Kitchen — Desa ParkCity">
+          </figure>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+<!-- ===== ABOUT US ===== -->
+<section class="about" id="about">
+  <div class="wrap">
+    <!-- Section heading on top (like 'Our Popular Homes') -->
+    <div class="section-head">
+      <div class="eyebrow"><span class="rule"></span> About Us</div>
+    </div>
+
+    <!-- Two-column content -->
+    <div class="about-wrap">
+      <!-- Left image -->
+      <div class="about-img">
+        <img src="assets/about-building.png" alt="Modern minimalist white apartment building in Kuala Lumpur">
+      </div>
+
+      <!-- Right content -->
+      <div class="about-body">
+        <h2 class="about-title">Who we are and what you get from our spaces</h2>
+        <p>
+          At UrbanNest KL, we help you discover homes that are not only modern and stylish but also perfectly aligned with your lifestyle.
+          From premium condominiums to family-friendly terraces, we combine expertise and trust to guide you every step of the way.
+        </p>
+        <a href="#" class="btn-primary">Read More</a>
+
+        <div class="about-stats">
+          <div><b>5k+</b><span>Sell Properties</span></div>
+          <div><b>9.5/10</b><span>User Satisfaction</span></div>
+          <div><b>15 Years</b><span>Experience</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===== FEATURED AGENTS ===== -->
+<section class="agents" id="agents">
+  <div class="wrap agents-wrap">
+    <div class="agents-head">
+      <div class="eyebrow"><span class="rule"></span> Team</div>
+      <h2>Featured Agents</h2>
+    </div>
+
+    <!-- Pale blue background strip -->
+    <div class="agents-strip">
+      <div class="agents-grid">
+        <article class="agent-card">
+          <img src="assets/agent-1.png" alt="Agent Aisyah — UrbanNest KL" class="agent-photo">
+          <div class="agent-body">
+            <h3>Aisyah Rahman</h3>
+            <p>Specialist in Mont Kiara & Desa ParkCity.</p>
+            <div class="agent-meta">
+              <span>8 yrs exp.</span><span>MN: REN 32811</span>
+            </div>
+            <a href="#" class="agent-cta">Contact</a>
+          </div>
+        </article>
+
+        <article class="agent-card">
+          <img src="assets/agent-2.png" alt="Agent Daniel — UrbanNest KL" class="agent-photo">
+          <div class="agent-body">
+            <h3>Daniel Lim</h3>
+            <p>Focus on Bangsar & KLCC high-rises.</p>
+            <div class="agent-meta">
+              <span>6 yrs exp.</span><span>MN: REN 41207</span>
+            </div>
+            <a href="#" class="agent-cta">Contact</a>
+          </div>
+        </article>
+
+        <article class="agent-card">
+          <img src="assets/agent-3.png" alt="Agent Nurul — UrbanNest KL" class="agent-photo">
+          <div class="agent-body">
+            <h3>Nurul Zahra</h3>
+            <p>Starter homes & family condos across Cheras.</p>
+            <div class="agent-meta">
+              <span>5 yrs exp.</span><span>MN: REN 50192</span>
+            </div>
+            <a href="#" class="agent-cta">Contact</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="testimonials">
+  <div class="wrap testi-wrap">
+    <div class="testi-head">
+      <div class="eyebrow"><span class="rule"></span> Reviews</div>
+      <h2>Clients Love Us</h2>
+    </div>
+
+    <div class="testi-grid">
+      <blockquote class="testi">
+        <p>“Smooth process from search to signing. We found our condo in two weeks.”</p>
+        <footer>— Amir & Farah, Mont Kiara</footer>
+      </blockquote>
+      <blockquote class="testi">
+        <p>“Transparent pricing and honest advice. Highly recommend UrbanNest KL.”</p>
+        <footer>— Jia Wen, Bangsar</footer>
+      </blockquote>
+      <blockquote class="testi">
+        <p>“They understood our needs and curated listings that actually fit our budget.”</p>
+        <footer>— Hafiz, Cheras</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Quote band -->
+  <div class="quote-band">
+    <div class="wrap quote-wrap">
+      <div class="quote-author">
+        <div class="name">Mohd Shazwan</div>
+        <div class="role">Founder, UrbanNest KL</div>
+      </div>
+      <div class="quote-text">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        Because we value close relationships, we’re glad to pass along the positive real-estate experiences we’ve had with our clients.
+      </div>
+    </div>
+
+    <hr class="logo-divider" />
+
+    <div class="wrap partners" aria-label="Partners">
+      <div class="logo">NEXA DATA</div>
+      <div class="logo">CRESCENT HOME</div>
+      <div class="logo">CORESTACK</div>
+      <div class="logo">METRO DWELL</div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
