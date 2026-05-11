@@ -15,22 +15,30 @@
   <!-- ——— NAV ——— -->
   <header class="nav">
     <div class="wrap">
-      <div class="brand">
+      <a class="brand" href="#home" aria-label="UrbanNest KL home">
         <div class="logo" aria-hidden="true"></div>
-        UrbanNest KL
-      </div>
-      <nav class="menu" aria-label="Primary">
-        <a href="#" class="active" aria-current="page">Home</a>
-        <a href="#">About Us</a>
-        <a href="#">Properties</a>
-        <a href="#">Agents</a>
+        <span>UrbanNest KL</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="primaryMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="menu" id="primaryMenu" aria-label="Primary">
+        <a href="#home" class="active" aria-current="page">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#popular">Properties</a>
+        <a href="#agents">Agents</a>
+        <a href="#popular" class="mobile-cta">Find A House</a>
       </nav>
-      <a class="cta" href="#">Find A House</a>
+      <a class="cta" href="#popular">Find A House</a>
     </div>
   </header>
 
   <!-- ——— HERO (background image) ——— -->
-  <section class="hero">
+  <section class="hero" id="home">
     <div class="wrap">
       <div class="hero-copy">
         <h1>Find A House That Suits You</h1>
@@ -421,6 +429,8 @@
       <div class="logo">CORESTACK</div>
       <div class="logo">METRO DWELL</div>
     </div>
+
+    <p class="credit-note">designed and developed by Shazwan</p>
   </div>
 
   <script src="script.js" defer></script>
